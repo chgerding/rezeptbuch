@@ -1,1 +1,1 @@
-{"name":"Unser Rezeptbuch","short_name":"Rezeptbuch","start_url":"./","scope":"./","display":"standalone","background_color":"#f7f5ef","theme_color":"#26382d","lang":"de"}
+{"name":"Unser Rezeptbuch","short_name":"Rezeptbuch","start_url":"./","scope":"./","display":"standalone","background_color":"#f7f5ef","theme_color":"#26382d","lang":"de","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
